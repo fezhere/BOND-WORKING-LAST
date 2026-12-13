@@ -12,10 +12,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract BOND_v6_Ultimate.zip
+      - name: Extract BOND_v8_Monochrome_Media.zip
         run: |
           set -e
-          ZIP_FILE="BOND_v6_Ultimate.zip"
+          ZIP_FILE="BOND_v8_Monochrome_Media.zip"
           if [ ! -f "$ZIP_FILE" ]; then
             ZIP_FILE=$(ls BOND*.zip 2>/dev/null | head -n 1 || true)
           fi
